@@ -82,7 +82,7 @@ aho-corasick = { version = "1.0", optional = true }
 # Container
 flume = { version = "0.11", default-features = false, features = ["async"] }
 smallvec = { version = "1", features = ["union", "serde"] }
-lru = { version = "0.12", optional = true }
+lru = { version = "0.16", optional = true }
 arc-swap = { version = "1", optional = true }
 cidr = { version = "0.2", features = ["serde"] }
 
@@ -137,7 +137,7 @@ refinery = { version = "0.8", features = ["rusqlite"] }
 refinery-core = "0.8"
 rusqlite = { version = "=0.31", features = ["chrono", "winsqlite3"] }
 cbor4ii = { version = "0.3", features = ["use_std", "serde1"] }
-maxminddb = { version = "0.24", optional = true }
+maxminddb = { version = "0.27", optional = true }
 
 tokio = { version = "1", features = [
     "rt",
